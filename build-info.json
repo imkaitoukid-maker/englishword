@@ -1,6 +1,6 @@
 {
-  "build": "697c13defd53",
-  "generatedAt": "2026-12-26T11:57:01.294Z",
+  "build": "9e986c6fb93e",
+  "generatedAt": "2026-12-26T12:39:36.396Z",
   "shellFiles": [
     ".nojekyll",
     "art/approved-v3/animals.png",
@@ -121,8 +121,8 @@
     "art/pearson/p3-moon.jpg",
     "art/pearson/p3-slug.jpg",
     "art/pearson/p3-woolly.jpg",
-    "assets/index-9weUXvqa.js",
     "assets/index-Db033IcR.css",
+    "assets/index-DIYBqsmd.js",
     "assets/pcm-worklet-CMvn5ZSB.js",
     "audio/edge-jenny/manifest.json",
     "audio/edge-jenny/prompts/a-few.mp3",
